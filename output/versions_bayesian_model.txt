@@ -1,0 +1,4 @@
+R version 4.5.3 (2026-03-11)
+x86_64-conda-linux-gnu
+brms 2.24.1
+rstan 2.32.7

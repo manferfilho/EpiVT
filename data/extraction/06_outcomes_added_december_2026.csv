@@ -1,0 +1,91 @@
+study,outcome,record,result,events,total,unit,how_obtained,place_in_report,use,note
+Schmidt 2010,tamponade,main,no tamponade reported,NR,NR,patients,not reported,"Results, Complications",not used,One patient died during the procedure after the guidewire perforated the right ventricle; the report does not call this tamponade or state drainage.
+Roberts-Thomson 2010,tamponade,main,no tamponade reported,NR,NR,patients,not reported,"Results, Access Complications",described in words only,"Pericardial bleeding of 80 to 250 mL in 7 patients, stopped during the procedure."
+Grimard 2010,tamponade,main,"8 tamponades that needed emergency drainage, percutaneous or by thoracotomy, among 12 effusions",8,NR,patients as printed,events reported; total not stated,"Results, Adverse Events Related to RF Procedure",described in words only,One more patient died during the procedure of cardiogenic shock with tamponade after right ventricular injury; the report does not say whether this was one of the 8.
+Bai 2011,tamponade,main,no tamponade after ablation or at discharge (group 2),0,26,patients,zero stated,"Results, Complications",main analysis,
+Mahapatra 2011,tamponade,main,no tamponade reported,NR,NR,patients,not reported,Results,not used,"The right ventricle was punctured during access in 7 of 41 patients, and 2 of them needed drainage for more than 24 h; not called tamponade, and no haemodynamic effect stated."
+Di Biase 2012,tamponade,main,"no periprocedural complication in the whole study (92 patients), applied to the 47 with pericardial access",0,47,patients,zero stated for the whole cohort; total calculated (4 + 43),"Results, Ablation data and Complications; Table 2",main analysis,
+Mathew 2012,tamponade,main,no tamponade reported,NR,NR,patients,not reported,"Abstract, Results",not used,Effusion after 5 of 77 epicardial procedures and surgery in 2 patients; none called tamponade.
+Dyrda 2014,tamponade,main,"1 tamponade 13 h after the procedure, in a patient given low-molecular-weight heparin by mistake; drained percutaneously",1,85,procedures,reported,"Results, Complications (p. 674)",not used,"Counted per procedure, so not pooled. A second delayed bleed, also drained, is not called tamponade."
+Sawhney 2016,tamponade,main,no tamponade reported,NR,NR,patients,not reported,Methods 2.5; Results 3.3.1,not used,Tamponade is not among the complications listed in the report.
+Shi 2018,tamponade,main,no tamponade during the mapping procedure,0,33,patients,zero stated; total calculated,"Results, Complications",main analysis,Two delayed pericardial collections needed the drain to be reinserted; the report does not call them tamponade.
+Lin 2018,tamponade,main,1 delayed tamponade that needed drainage,1,80,patients,reported,"Results, Complications; Table 3",main analysis,Whole mixed cohort.
+Mohanty 2022,tamponade,main,no tamponade reported,NR,NR,patients,not reported,"Results, Procedural complications",not used,"One minor effusion, managed conservatively."
+Conti 2023,tamponade,main,no tamponade,0,69,patients,zero stated,Results (p. 83),main analysis,
+Matos 2023,tamponade,main,no tamponade reported in the group used by the review,NR,NR,patients,not reported,Results 3.7,not used,"Four pericardial events needed intervention in the matched subgroup of 43 (1 pericardiocentesis, 1 surgical repair of a right ventricular laceration, 2 drainages of haemopericardium); none is called tamponade. The one tamponade of the study was in its other group."
+Zucchelli 2024,tamponade,main,no tamponade reported,NR,NR,patients,not reported,"Abstract, Results",not used,"""No major complications and no significant bleeding"" is not a statement that no tamponade occurred."
+Romero 2025,tamponade,main,no tamponade reported,NR,NR,patients,not reported,Results,not used,Acute complications are not listed one by one.
+Darma 2026,tamponade,main,"5 tamponades: pericardiocentesis in 4, surgery in 1 (after a steam pop)",5,74,patients,reported,"Results, Periprocedural and in-hospital complications",main analysis,The mechanism of the 4 drained by pericardiocentesis is not stated; the same 4 are counted as effusion in form 05.
+Polańska-Skrzypczyk 2026,tamponade,main,1 delayed tamponade; its treatment is not stated,1,37,patients,reported,"Results, Procedural characteristics; Discussion",sensitivity analysis,"The report says that all complications were managed without sequelae and, elsewhere, conservatively."
+Schmidt 2010,gastrointestinal_events,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Schmidt 2010,colchicine_discontinuation,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Roberts-Thomson 2010,gastrointestinal_events,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Roberts-Thomson 2010,colchicine_discontinuation,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Grimard 2010,gastrointestinal_events,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Grimard 2010,colchicine_discontinuation,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Bai 2011,gastrointestinal_events,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Bai 2011,colchicine_discontinuation,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Mahapatra 2011,gastrointestinal_events,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Mahapatra 2011,colchicine_discontinuation,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Di Biase 2012,gastrointestinal_events,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Di Biase 2012,colchicine_discontinuation,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Mathew 2012,gastrointestinal_events,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Mathew 2012,colchicine_discontinuation,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Dyrda 2014,gastrointestinal_events,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Dyrda 2014,colchicine_discontinuation,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Sawhney 2016,gastrointestinal_events,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Sawhney 2016,colchicine_discontinuation,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Shi 2018,gastrointestinal_events,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Shi 2018,colchicine_discontinuation,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Lin 2018,gastrointestinal_events,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Lin 2018,colchicine_discontinuation,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Mohanty 2022,gastrointestinal_events,main,not reported; colchicine was given only as treatment to a few patients,NR,NR,patients,not reported,,not used,
+Mohanty 2022,colchicine_discontinuation,main,not reported; colchicine was given only as treatment to a few patients,NR,NR,patients,not reported,,not used,
+Conti 2023,gastrointestinal_events,main,not reported; colchicine was given only as treatment to a few patients,NR,NR,patients,not reported,,not used,
+Conti 2023,colchicine_discontinuation,main,not reported; colchicine was given only as treatment to a few patients,NR,NR,patients,not reported,,not used,
+Matos 2023,gastrointestinal_events,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Matos 2023,colchicine_discontinuation,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Zucchelli 2024,gastrointestinal_events,main,not reported; colchicine was given only as treatment to a few patients,NR,NR,patients,not reported,,not used,
+Zucchelli 2024,colchicine_discontinuation,main,not reported; colchicine was given only as treatment to a few patients,NR,NR,patients,not reported,,not used,
+Romero 2025,gastrointestinal_events,main,"diarrhoea with or without abdominal cramping, self-limited; attributed to colchicine, given to all as prophylaxis",13,129,patients,reported,"Methods, Periprocedural anti-inflammatory therapy; Results",described in words only,
+Romero 2025,colchicine_discontinuation,main,"none stopped; all completed 6 weeks, with a lower dose (0.3 mg twice daily) in the 13 with gastrointestinal side effects",0,129,patients,zero stated,Results,described in words only,
+Darma 2026,gastrointestinal_events,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Darma 2026,colchicine_discontinuation,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Polańska-Skrzypczyk 2026,gastrointestinal_events,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Polańska-Skrzypczyk 2026,colchicine_discontinuation,main,not applicable: no colchicine given or mentioned,NR,NR,patients,not applicable,,not used,
+Schmidt 2010,readmission_for_pericarditis,main,not reported,NR,NR,patients,not reported,,not used,
+Roberts-Thomson 2010,readmission_for_pericarditis,main,not reported,NR,NR,patients,not reported,,not used,
+Grimard 2010,readmission_for_pericarditis,main,not reported,NR,NR,patients,not reported,,not used,
+Bai 2011,readmission_for_pericarditis,main,not reported,NR,NR,patients,not reported,,not used,
+Mahapatra 2011,readmission_for_pericarditis,main,not reported,NR,NR,patients,not reported,,not used,Its 2010 abstract gives 5 readmissions for atrial fibrillation.
+Di Biase 2012,readmission_for_pericarditis,main,not reported,NR,NR,patients,not reported,,not used,
+Mathew 2012,readmission_for_pericarditis,main,not reported,NR,NR,patients,not reported,,not used,
+Dyrda 2014,readmission_for_pericarditis,main,not reported,NR,NR,patients,not reported,,not used,
+Sawhney 2016,readmission_for_pericarditis,main,not reported,NR,NR,patients,not reported,,not used,
+Shi 2018,readmission_for_pericarditis,main,not reported,NR,NR,patients,not reported,,not used,
+Lin 2018,readmission_for_pericarditis,main,not reported,NR,NR,patients,not reported,,not used,
+Mohanty 2022,readmission_for_pericarditis,main,not reported,NR,NR,patients,not reported,,not used,
+Conti 2023,readmission_for_pericarditis,main,not reported,NR,NR,patients,not reported,,not used,
+Matos 2023,readmission_for_pericarditis,main,not reported,NR,NR,patients,not reported,,not used,
+Zucchelli 2024,readmission_for_pericarditis,main,not reported,NR,NR,patients,not reported,,not used,
+Romero 2025,readmission_for_pericarditis,main,not reported,NR,NR,patients,not reported,,not used,"Admission for pericarditis is named as an outcome, without a result."
+Darma 2026,readmission_for_pericarditis,main,not reported,NR,NR,patients,not reported,,not used,
+Polańska-Skrzypczyk 2026,readmission_for_pericarditis,main,not reported,NR,NR,patients,not reported,,not used,4 patients were admitted for arrhythmia or heart failure.
+Schmidt 2010,pain_score,main,not reported,NR,NR,patients,not reported,,not used,
+Roberts-Thomson 2010,pain_score,main,not reported,NR,NR,patients,not reported,,not used,
+Grimard 2010,pain_score,main,not reported,NR,NR,patients,not reported,,not used,
+Bai 2011,pain_score,main,not reported,NR,NR,patients,not reported,,not used,
+Mahapatra 2011,pain_score,main,"score of 0 to 3 set by the analgesia needed, the morning after the procedure: mean 1.58 (SD 0.79) in 33 patients without new atrial fibrillation and 2.25 in 8 with it",NR,NR,patients,reported,"Methods, Pericarditis score; Table 1; Results",described in words only,0: oral non-steroidal anti-inflammatory drugs at over-the-counter doses; 1: oral and intravenous ones at higher doses; 2: an opioid by patient-controlled pump; 3: pain despite it. The SD of the second group is 0.16 in Table 1 and 0.46 in the text. Not one of the registered scales.
+Di Biase 2012,pain_score,main,not reported,NR,NR,patients,not reported,,not used,
+Mathew 2012,pain_score,main,not reported,NR,NR,patients,not reported,,not used,
+Dyrda 2014,pain_score,main,not reported,NR,NR,patients,not reported,,not used,
+Sawhney 2016,pain_score,main,not reported,NR,NR,patients,not reported,,not used,
+Shi 2018,pain_score,main,not reported,NR,NR,patients,not reported,,not used,
+Lin 2018,pain_score,main,not reported,NR,NR,patients,not reported,,not used,Pain is described without a scale.
+Mohanty 2022,pain_score,main,not reported,NR,NR,patients,not reported,,not used,
+Conti 2023,pain_score,main,not reported,NR,NR,patients,not reported,,not used,
+Matos 2023,pain_score,main,not reported,NR,NR,patients,not reported,,not used,
+Zucchelli 2024,pain_score,main,not reported,NR,NR,patients,not reported,,not used,
+Romero 2025,pain_score,main,"Wong-Baker FACES scale (0 to 10): median 0 at 6, 12, 24 and 48 h",NR,NR,patients,reported,"Methods, Outcomes; Results; Discussion",described in words only,
+Darma 2026,pain_score,main,not reported,NR,NR,patients,not reported,,not used,
+Polańska-Skrzypczyk 2026,pain_score,main,not reported,NR,NR,patients,not reported,,not used,

@@ -1,0 +1,116 @@
+form,column,meaning
+01_studies,study,First author and year. The key that links all forms.
+01_studies,reference,Reference as in the article.
+01_studies,pmid,"PubMed identifier (checked in PubMed on 22 December 2026). Empty: not in PubMed (Mathew 2012, a conference abstract)."
+01_studies,doi,Digital object identifier. Empty: none (Mathew 2012).
+01_studies,reports,Reports of the study that were used.
+01_studies,entry_rule,"How the study entered the review. ""registered criteria"": it meets the registered eligibility criteria. The other values are the three additional entry rules (Supplementary Tables S2 and S19): counts including access or mapping without epicardial ablation; counted per procedure; mixed population."
+01_studies,design,"Design, as the report describes it."
+01_studies,country,Countries of the centres.
+01_studies,centres_n,Number of centres.
+01_studies,centres,"Centres, with the source of the name when it is not the Methods section."
+01_studies,enrolment_period,First and last month or year of enrolment.
+01_studies,may_share_patients_with,Report that may include some of the same patients.
+01_studies,enters_analyses_of,Outcomes to which the study adds a count.
+01_studies,note,Remarks.
+02_characteristics,study,Study key.
+02_characteristics,relevant_participants,Patients with ventricular tachycardia and percutaneous epicardial access; the group is named when it is not the whole cohort.
+02_characteristics,epicardial_ablation_delivered,Patients who had epicardial ablation. Counts of procedures are named as such.
+02_characteristics,epicardial_procedures,"Epicardial procedures, attempted and successful, as reported."
+02_characteristics,age_years,"Age in years, as reported, and the group it refers to."
+02_characteristics,men_percent,"Men, %, and the group. ""calculated"": from printed counts."
+02_characteristics,underlying_heart_disease,"Heart disease, as reported (Supplementary Table S10). Numbers are patients unless stated otherwise."
+03_access_prophylaxis_follow_up,study,Study key.
+03_access_prophylaxis_follow_up,access_technique,How the pericardial space was entered.
+03_access_prophylaxis_follow_up,routine_prophylaxis,"Drugs given to all patients to prevent pericarditis, and drugs given around the procedure for other reasons."
+03_access_prophylaxis_follow_up,counting_window_and_follow_up,"When complications were looked for and counted, and the length of follow-up."
+04_prophylaxis_groups,study,"Study key. The form covers the 3 studies with groups defined by prophylaxis, or whose authors compared their prophylaxis with other studies."
+04_prophylaxis_groups,group,Group of patients or procedures.
+04_prophylaxis_groups,regimen,What the group received.
+04_prophylaxis_groups,route,Route of administration.
+04_prophylaxis_groups,dose,"Dose, as reported."
+04_prophylaxis_groups,timing,When it was given.
+04_prophylaxis_groups,duration,For how long.
+04_prophylaxis_groups,patients,Patients in the group.
+04_prophylaxis_groups,procedures,Procedures in the group.
+04_prophylaxis_groups,how_groups_were_formed,How patients or procedures came into the group.
+04_prophylaxis_groups,place_in_report,"Section, table or page of the report."
+04_prophylaxis_groups,note,Remarks.
+05_outcome_counts,study,Study key.
+05_outcome_counts,outcome,pericarditis; chest_pain (pericarditic or post-access chest pain); ecg_changes (pericarditic ECG changes); effusion (new or worsening pericardial effusion not attributed to bleeding or injury); new_onset_af (new-onset atrial fibrillation).
+05_outcome_counts,record,"Name of the count. ""main"" is the count that the analyses use unless analysis_sets.csv names another record."
+05_outcome_counts,definition_level,"Pericarditis only: the narrowest of the three registered definitions that the count meets. strict: pericarditic chest pain plus pericarditic ECG changes; investigator-diagnosed (the primary definition): any diagnosis by the investigators, with or without stated criteria; widest: also reports limited to severe events or written as narrative. A count under a narrower definition also enters the wider ones. none: the count enters no definition."
+05_outcome_counts,who_is_counted,The group of patients or procedures that the count refers to.
+05_outcome_counts,events,Patients or procedures with the event.
+05_outcome_counts,total,Patients or procedures at risk.
+05_outcome_counts,unit,"What is counted: patients or procedures. ""patients as printed"": the report says patients, but its other counts are of procedures."
+05_outcome_counts,how_obtained,"reported, calculated (with the calculation), assumed or inferred."
+05_outcome_counts,definition_in_report,How the report defines or describes the event.
+05_outcome_counts,how_events_were_found,How the report looked for the event.
+05_outcome_counts,counting_window,The period over which events were counted.
+05_outcome_counts,place_in_report,"Section, table or page of the report where the count was read."
+05_outcome_counts,use,"main analysis; sensitivity analysis; comparison within the study; described in words only or given in the text only (printed in the article, in no pooled analysis); not used."
+05_outcome_counts,note,Remarks.
+06_outcomes_added_december_2026,study,Study key.
+06_outcomes_added_december_2026,outcome,"The registered outcomes that were extracted last, in December 2026: tamponade (tamponade requiring intervention); gastrointestinal_events (of colchicine); colchicine_discontinuation; readmission_for_pericarditis; pain_score."
+06_outcomes_added_december_2026,record,"Name of the count, as in form 05."
+06_outcomes_added_december_2026,result,What the report says.
+06_outcomes_added_december_2026,events,Patients or procedures with the event.
+06_outcomes_added_december_2026,total,Patients or procedures at risk.
+06_outcomes_added_december_2026,unit,"What is counted: patients or procedures. ""patients as printed"": the report says patients, but its other counts are of procedures."
+06_outcomes_added_december_2026,how_obtained,"reported, calculated, zero stated, not reported, or not applicable."
+06_outcomes_added_december_2026,place_in_report,"Section, table or page of the report where the count was read."
+06_outcomes_added_december_2026,use,As in form 05.
+06_outcomes_added_december_2026,note,Remarks.
+07_bleeding_and_access_events,study,Study key.
+07_bleeding_and_access_events,who_is_counted,The group of patients or procedures that the count refers to.
+07_bleeding_and_access_events,event,"Bleeding, injury or other event of access or of the procedure. These events are not counted as effusion in form 05."
+07_bleeding_and_access_events,events,Patients or procedures with the event.
+07_bleeding_and_access_events,total,Patients or procedures at risk.
+07_bleeding_and_access_events,unit,"What is counted: patients or procedures. ""patients as printed"": the report says patients, but its other counts are of procedures."
+07_bleeding_and_access_events,when,When the event happened or was counted.
+07_bleeding_and_access_events,place_in_report,"Section, table or page of the report where the count was read."
+07_bleeding_and_access_events,note,Remarks.
+08_risk_of_bias_jbi,study,Study key.
+08_risk_of_bias_jbi,Q1,"Item 1 of the JBI checklist for prevalence studies: sample frame appropriate to the target population. Yes, No or Unclear; Supplementary Table S3 gives the rule."
+08_risk_of_bias_jbi,Q2,"Item 2 of the JBI checklist for prevalence studies: participants sampled in an appropriate way. Yes, No or Unclear; Supplementary Table S3 gives the rule."
+08_risk_of_bias_jbi,Q3,"Item 3 of the JBI checklist for prevalence studies: sample size adequate. Yes, No or Unclear; Supplementary Table S3 gives the rule."
+08_risk_of_bias_jbi,Q4,"Item 4 of the JBI checklist for prevalence studies: subjects and setting described in detail. Yes, No or Unclear; Supplementary Table S3 gives the rule."
+08_risk_of_bias_jbi,Q5,"Item 5 of the JBI checklist for prevalence studies: data analysis covering the identified sample. Yes, No or Unclear; Supplementary Table S3 gives the rule."
+08_risk_of_bias_jbi,Q6,"Item 6 of the JBI checklist for prevalence studies: valid methods to identify the condition. Yes, No or Unclear; Supplementary Table S3 gives the rule."
+08_risk_of_bias_jbi,Q7,"Item 7 of the JBI checklist for prevalence studies: condition measured in a standard, reliable way for all participants. Yes, No or Unclear; Supplementary Table S3 gives the rule."
+08_risk_of_bias_jbi,Q8,"Item 8 of the JBI checklist for prevalence studies: appropriate statistical analysis. Yes, No or Unclear; Supplementary Table S3 gives the rule."
+08_risk_of_bias_jbi,Q9,"Item 9 of the JBI checklist for prevalence studies: response rate adequate, applied as completeness of follow-up. Yes, No or Unclear; Supplementary Table S3 gives the rule."
+09_risk_of_bias_robins_i,study,Study key (the one study with a comparison that is reported in the article).
+09_risk_of_bias_robins_i,comparison,Comparison that was judged.
+09_risk_of_bias_robins_i,outcome,Outcome that was judged.
+09_risk_of_bias_robins_i,D1_confounding,"ROBINS-I domain 1, bias due to confounding: Low, Moderate, Serious or Critical."
+09_risk_of_bias_robins_i,D2_selection_of_participants,"Domain 2, bias in the selection of participants."
+09_risk_of_bias_robins_i,D3_classification_of_interventions,"Domain 3, bias in the classification of interventions."
+09_risk_of_bias_robins_i,D4_deviations_from_interventions,"Domain 4, bias due to deviations from the intended interventions."
+09_risk_of_bias_robins_i,D5_missing_data,"Domain 5, bias due to missing data."
+09_risk_of_bias_robins_i,D6_measurement_of_outcome,"Domain 6, bias in the measurement of outcomes."
+09_risk_of_bias_robins_i,D7_selection_of_result,"Domain 7, bias in the selection of the reported result."
+09_risk_of_bias_robins_i,overall,Overall judgement.
+09_risk_of_bias_robins_i,D1_reason,Reason for the judgement of domain 1.
+09_risk_of_bias_robins_i,D2_reason,Reason for the judgement of domain 2.
+09_risk_of_bias_robins_i,D3_reason,Reason for the judgement of domain 3.
+09_risk_of_bias_robins_i,D4_reason,Reason for the judgement of domain 4.
+09_risk_of_bias_robins_i,D5_reason,Reason for the judgement of domain 5.
+09_risk_of_bias_robins_i,D6_reason,Reason for the judgement of domain 6.
+09_risk_of_bias_robins_i,D7_reason,Reason for the judgement of domain 7.
+10_cohorts_not_in_the_review,study,"First author and year. These 15 cohorts were held back by the screening rules and are not in the review: their counts also include other patients or procedures, so their eligibility could not be confirmed."
+10_cohorts_not_in_the_review,reference,Reference.
+10_cohorts_not_in_the_review,doi,Digital object identifier.
+10_cohorts_not_in_the_review,outcome,As in form 05.
+10_cohorts_not_in_the_review,record,"Name of the count, as in form 05."
+10_cohorts_not_in_the_review,definition_level,"Pericarditis only, as in form 05."
+10_cohorts_not_in_the_review,who_is_counted,"The group that the count refers to, and what is known about epicardial access."
+10_cohorts_not_in_the_review,events,Patients or procedures with the event.
+10_cohorts_not_in_the_review,total,Patients or procedures at risk.
+10_cohorts_not_in_the_review,unit,What is counted.
+10_cohorts_not_in_the_review,how_obtained,"reported, calculated or assumed."
+10_cohorts_not_in_the_review,definition_in_report,How the report defines or describes the event.
+10_cohorts_not_in_the_review,place_in_report,"Section, table or page of the report where the count was read."
+10_cohorts_not_in_the_review,use,sensitivity analysis: enters the check with cohorts that are not in the review (Supplementary Table S17); not used.
+10_cohorts_not_in_the_review,note,Remarks.

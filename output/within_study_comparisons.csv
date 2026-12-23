@@ -1,0 +1,7 @@
+"outcome","comparison","events_steroid","total_steroid","events_none","total_none","odds_ratio","ci_lower","ci_upper","fisher_p"
+"pericarditis","intrapericardial steroid against none",5,38,5,17,0.371218428695505,0.0708791932842418,1.92087425598363,0.254561485849776
+"pericarditis","systemic steroid against none",3,30,5,17,0.275095584102157,0.0366343230390723,1.67659123155613,0.117559656194552
+"chest_pain","intrapericardial steroid against none",8,38,10,17,0.19355154706416,0.0449926562481984,0.761713700119529,0.0114412358171283
+"chest_pain","systemic steroid against none",13,30,10,17,0.542554006483033,0.133884041230551,2.08849900813049,0.371468812167207
+"ecg_changes","intrapericardial steroid against none",14,38,7,17,0.836132219652136,0.224442051017742,3.22136014566412,0.772524548655539
+"ecg_changes","systemic steroid against none",9,30,7,17,0.61883024528535,0.149916824855333,2.57060529481161,0.527770463637061

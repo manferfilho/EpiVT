@@ -1,0 +1,6 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+# drawn when the code is run; not stored in the repository
+output/figures/

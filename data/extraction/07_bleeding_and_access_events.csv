@@ -1,0 +1,40 @@
+study,who_is_counted,event,events,total,unit,when,place_in_report,note
+Schmidt 2010,all patients who had the procedure,"right ventricular perforation by the guidewire, followed by death",1,59,patients,during the procedure,"Results, Complications",
+Schmidt 2010,all patients who had the procedure,bleeding from the liver,2,59,patients,around the procedure,"Results, Complications",One needed surgery.
+Schmidt 2010,all patients who had the procedure,bleeding at the vascular access site,1,59,patients,around the procedure,"Results, Complications",
+Roberts-Thomson 2010,all patients with attempted access,"pericardial bleeding of more than 50 mL, or that precluded anticoagulation, with probable ventricular puncture",7,137,patients,during access,"Results, Access Complications (p. 409); Methods (p. 407)",80 to 250 mL aspirated; stopped during the procedure. The total is not printed with this count.
+Roberts-Thomson 2010,with anticoagulation,"pericardial bleeding, as above",4,94,patients as printed,during access,"Results, Access Complications (p. 409)",The two totals (94 and 56) match neither the patients (137) nor the procedures (149).
+Roberts-Thomson 2010,without anticoagulation,"pericardial bleeding, as above",3,56,patients as printed,during access,"Results, Access Complications (p. 409)",As above.
+Grimard 2010,whole cohort,death from cardiogenic shock with tamponade after right ventricular injury,1,NR,patients as printed,during the procedure,"Abstract; Results, Adverse Events Related to RF Procedure (p. 60)",The report does not say whether this case is among its 12 effusions.
+Grimard 2010,all attempted procedures,"pneumopericardium, drained percutaneously",1,35,procedures,around the procedure,"Results, Adverse Events Related to RF Procedure (p. 60); Table 2",
+Bai 2011,group 2 (subxiphoid access),groin haematoma,1,26,patients,around the procedure,"Results, Complications",No major complication.
+Bai 2011,group 1 (endocardial ablation only),groin haematoma,2,23,patients,around the procedure,"Results, Complications",No major complication.
+Mahapatra 2011,all patients,right ventricular puncture,7,41,patients,during access,Results,2 of the 7 needed drainage for more than 24 h; no transfusion.
+Mahapatra 2011,patients of the 2010 abstract,right ventricular puncture,4,40,patients,during the procedure,"2010 abstract, Results",An earlier report of the same cohort.
+Di Biase 2012,patients with pericardial access,right ventricular puncture,0,47,patients,around the procedure and at follow-up,"Results, Complications",No coronary injury either.
+Di Biase 2012,whole cohort,haematoma,2,92,patients,around the procedure and at follow-up,"Results, Complications",One in each group; site not stated.
+Mathew 2012,whole cohort,injury that needed surgery (right ventricular perforation; pericardial sheath placed through the liver),2,NR,patients,around the procedure,"Abstract, Results",61 patients and 77 procedures; the abstract does not say to which the count refers.
+Dyrda 2014,all procedures,moderate to severe pericardial bleeding (more than 80 mL),4,85,procedures,"2 acute, 2 delayed (13 h and 4.75 h)","Results, Complications (p. 674)",The 2 delayed cases were drained percutaneously. No procedure-related death.
+Dyrda 2014,all procedures,groin haematoma,1,85,procedures,not stated,"Results, Complications (p. 674)",
+Sawhney 2016,uninterrupted warfarin,fall of haemoglobin of more than 2 g/dL,5,13,patients,to 3 months,Results 3.3.1,"No transfusion, surgery, coronary injury or death in either group."
+Sawhney 2016,no warfarin,fall of haemoglobin of more than 2 g/dL,9,33,patients,to 3 months,Results 3.3.1,As above.
+Sawhney 2016,uninterrupted warfarin,right ventricular puncture,4,13,patients,during the procedure,Results 3.3.1,Calculated from 30.8%.
+Sawhney 2016,no warfarin,right ventricular puncture,5,33,patients,during the procedure,Results 3.3.1,Calculated from 15.2%.
+Shi 2018,all patients,"haemopericardium during mapping, or tamponade",0,33,patients,during the procedure,"Results, Safety and Feasibility; Results, Complications",
+Lin 2018,whole mixed cohort,pericardial bleeding of more than 80 mL,5,80,patients,acute,"Results, Complications; Table 3",
+Lin 2018,whole mixed cohort,intrathoracic bleeding,1,80,patients,acute,"Results, Complications",
+Lin 2018,whole mixed cohort,right ventricular puncture without consequence,6,80,patients,during the procedure,Table 3,
+Lin 2018,whole mixed cohort,subxiphoid haematoma,1,80,patients,during the procedure,Table 3,
+Mohanty 2022,group 1 (epicardial ablation),groin haematoma,2,70,patients,around the procedure,"Results, Procedural complications",
+Conti 2023,all analysed patients,"pericardial or intrathoracic bleeding, or tamponade",0,69,patients,in hospital,Results (p. 83),
+Conti 2023,all analysed patients,vascular complication,2,69,patients,in hospital,Results (p. 82),One femoral pseudoaneurysm needed surgery.
+Matos 2023,propensity-matched patients with combined ablation,right ventricular laceration with pericardial haemorrhage (1) and haemopericardium found during ablation (2),3,43,patients,during the procedure,Results 3.7,The 3 events left out of the effusion count.
+Matos 2023,group with combined endo-epicardial ablation,right ventricular puncture,4,53,patients,during the procedure,Results 3.5,Calculated from 7%.
+Matos 2023,group without combined ablation,right ventricular puncture,3,263,patients,during the procedure,Results 3.5,Calculated from 1%.
+Zucchelli 2024,carbon dioxide insufflation arm,major complication or significant bleeding,0,22,patients,around the procedure and in hospital,Abstract; Results,
+Zucchelli 2024,carbon dioxide insufflation arm,vascular complication,1,22,patients,in hospital,"Results, Control group comparison",
+Darma 2026,all patients,tamponade (1 after a steam pop; mechanism of the other 4 not stated),5,74,patients,around the procedure and in hospital,"Results, Periprocedural and in-hospital complications",The 4 without a stated mechanism are counted as effusion (form 05); all 5 are counted as tamponade (form 06).
+Darma 2026,all patients,injury of the spleen during access,1,74,patients,around the procedure,"Results, Periprocedural and in-hospital complications",
+Darma 2026,all patients,puncture of the abdominal aorta during access,1,74,patients,around the procedure,"Results, Periprocedural and in-hospital complications",
+Polańska-Skrzypczyk 2026,all patients,small pericardial bleed,1,37,patients,during the procedure,"Results, Procedural characteristics",
+Polańska-Skrzypczyk 2026,all patients,right ventricular puncture,1,37,patients,during the procedure,"Results, Procedural characteristics",

@@ -1,0 +1,35 @@
+item,description,n
+identified_pubmed,Records identified: PubMed,1427
+identified_embase,Records identified: Embase,2971
+identified_central,Records identified: CENTRAL,42
+identified_scopus,Records identified: Scopus,1731
+identified_web_of_science,Records identified: Web of Science,1485
+identified_clinicaltrials_gov,Records identified: ClinicalTrials.gov,433
+identified_who_ictrp,Records identified: WHO ICTRP,920
+duplicates_databases,Duplicate database records removed before screening,1384
+duplicates_registers,Duplicate register records removed before screening,47
+excluded_databases_title_abstract,Database records excluded on title and abstract,4022
+excluded_databases_abstract,Database reports excluded on their abstract after matching,370
+excluded_registers,Register records excluded,1061
+database_records_merged,Duplicate database records merged when records were matched to reports,712
+database_records_split,Database records split into two reports,1
+register_duplicates_after_screening,Register records that duplicated a record of the other register,9
+registers_counted_through_databases,Register records counted through their database records,25
+not_retrieved,Database reports not retrieved,38
+excluded_not_primary_research,Reports excluded: not primary research,135
+excluded_non_human_or_paediatric,Reports excluded: non-human or paediatric only,11
+excluded_no_vt,Reports excluded: no VT component,36
+excluded_no_percutaneous_epicardial_route,Reports excluded: no percutaneous epicardial route,323
+excluded_fewer_than_20,Reports excluded: fewer than 20 relevant participants,277
+excluded_no_relevant_outcome,Reports excluded: no relevant outcome,379
+excluded_eligibility_not_confirmed,Reports excluded: eligibility could not be confirmed,135
+excluded_ongoing_or_without_results,Reports excluded: ongoing or without results,18
+included_reports,Reports of included studies,28
+included_studies,Studies included in the review,18
+independent_cohorts_at_most,Independent cohorts among the included studies (at most),16
+other_conference_abstracts,Other sources: conference abstracts identified,693
+other_citation_searching,Other sources: records from citation searching,115
+other_records,Other sources: other records,11
+other_assessed,Other sources: reports assessed for eligibility,157
+other_excluded,Other sources: reports excluded at full-text assessment,148
+other_eligibility_not_confirmed,Other sources: reports whose eligibility could not be confirmed,9

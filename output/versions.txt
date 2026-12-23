@@ -1,0 +1,5 @@
+R version 4.5.3 (2026-03-11)
+x86_64-conda-linux-gnu
+metafor 5.0.1
+lme4 2.0.6
+metasens 1.5.3
